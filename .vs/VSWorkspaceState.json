@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\WinApp",
+    "\\WinApp\\Controllers",
+    "\\WinApp\\Models",
+    "\\WinApp\\Models\\Migration",
+    "\\WinApp\\obj",
+    "\\WinApp\\Properties",
+    "\\WinApp\\SQL",
+    "\\WinApp\\Views",
+    "\\WinApp\\VST"
+  ],
+  "SelectedNode": "\\WinApp\\WinApp.csproj.user",
+  "PreviewInSolutionExplorer": false
+}

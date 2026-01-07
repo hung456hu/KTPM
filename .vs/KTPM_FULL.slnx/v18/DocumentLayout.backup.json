@@ -1,0 +1,354 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Downloads\\KTPM_FULL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Downloads\\KTPM_FULL\\WinApp\\Views\\Me\\ProfileView.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WinApp\\Views\\Me\\ProfileView.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Downloads\\KTPM_FULL\\WinApp\\Controllers\\MeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WinApp\\Controllers\\MeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Downloads\\KTPM_FULL\\WinApp\\Controllers\\AdminController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WinApp\\Controllers\\AdminController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Downloads\\KTPM_FULL\\WinApp\\Models\\Account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WinApp\\Models\\Account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Downloads\\KTPM_FULL\\WinApp\\Controllers\\BaseController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WinApp\\Controllers\\BaseController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Downloads\\KTPM_FULL\\WinApp\\Views\\Home\\Developer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WinApp\\Views\\Home\\Developer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Downloads\\KTPM_FULL\\WinApp\\Views\\Admin\\Test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WinApp\\Views\\Admin\\Test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Downloads\\KTPM_FULL\\WinApp\\Views\\TaiKhoan\\TaiKhoanManagerView.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WinApp\\Views\\TaiKhoan\\TaiKhoanManagerView.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Downloads\\KTPM_FULL\\WinApp\\Views\\HanhChinh\\DonViSelector.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WinApp\\Views\\HanhChinh\\DonViSelector.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Downloads\\KTPM_FULL\\WinApp\\Controllers\\LoginController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WinApp\\Controllers\\LoginController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Downloads\\KTPM_FULL\\WinApp\\Models\\MigrateResult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WinApp\\Models\\MigrateResult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Downloads\\KTPM_FULL\\WinApp\\Controllers\\TaiKhoanController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WinApp\\Controllers\\TaiKhoanController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Downloads\\KTPM_FULL\\WinApp\\Models\\Migration\\Provider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WinApp\\Models\\Migration\\Provider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Downloads\\KTPM_FULL\\WinApp\\App.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WinApp\\App.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Downloads\\KTPM_FULL\\WinApp\\Controllers\\MigrateController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WinApp\\Controllers\\MigrateController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Downloads\\KTPM_FULL\\WinApp\\Actors\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WinApp\\Actors\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Downloads\\KTPM_FULL\\WinApp\\App_Data\\Actions.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WinApp\\App_Data\\Actions.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Downloads\\KTPM_FULL\\WinApp\\App_Data\\Config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WinApp\\App_Data\\Config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Downloads\\KTPM_FULL\\WinApp\\SQL\\Tables.sql||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WinApp\\SQL\\Tables.sql||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Downloads\\KTPM_FULL\\WinApp\\WinApp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WinApp\\WinApp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProfileView.cs",
+              "DocumentMoniker": "D:\\Downloads\\KTPM_FULL\\WinApp\\Views\\Me\\ProfileView.cs",
+              "RelativeDocumentMoniker": "WinApp\\Views\\Me\\ProfileView.cs",
+              "ToolTip": "D:\\Downloads\\KTPM_FULL\\WinApp\\Views\\Me\\ProfileView.cs",
+              "RelativeToolTip": "WinApp\\Views\\Me\\ProfileView.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:34:24.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MeController.cs",
+              "DocumentMoniker": "D:\\Downloads\\KTPM_FULL\\WinApp\\Controllers\\MeController.cs",
+              "RelativeDocumentMoniker": "WinApp\\Controllers\\MeController.cs",
+              "ToolTip": "D:\\Downloads\\KTPM_FULL\\WinApp\\Controllers\\MeController.cs",
+              "RelativeToolTip": "WinApp\\Controllers\\MeController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:33:41.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Developer.cs",
+              "DocumentMoniker": "D:\\Downloads\\KTPM_FULL\\WinApp\\Views\\Home\\Developer.cs",
+              "RelativeDocumentMoniker": "WinApp\\Views\\Home\\Developer.cs",
+              "ToolTip": "D:\\Downloads\\KTPM_FULL\\WinApp\\Views\\Home\\Developer.cs",
+              "RelativeToolTip": "WinApp\\Views\\Home\\Developer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:32:47.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Test.cs",
+              "DocumentMoniker": "D:\\Downloads\\KTPM_FULL\\WinApp\\Views\\Admin\\Test.cs",
+              "RelativeDocumentMoniker": "WinApp\\Views\\Admin\\Test.cs",
+              "ToolTip": "D:\\Downloads\\KTPM_FULL\\WinApp\\Views\\Admin\\Test.cs",
+              "RelativeToolTip": "WinApp\\Views\\Admin\\Test.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:32:43.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TaiKhoanManagerView.cs",
+              "DocumentMoniker": "D:\\Downloads\\KTPM_FULL\\WinApp\\Views\\TaiKhoan\\TaiKhoanManagerView.cs",
+              "RelativeDocumentMoniker": "WinApp\\Views\\TaiKhoan\\TaiKhoanManagerView.cs",
+              "ToolTip": "D:\\Downloads\\KTPM_FULL\\WinApp\\Views\\TaiKhoan\\TaiKhoanManagerView.cs",
+              "RelativeToolTip": "WinApp\\Views\\TaiKhoan\\TaiKhoanManagerView.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAADAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:25:13.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\Downloads\\KTPM_FULL\\WinApp\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "WinApp\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\Downloads\\KTPM_FULL\\WinApp\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "WinApp\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:05:16.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BaseController.cs",
+              "DocumentMoniker": "D:\\Downloads\\KTPM_FULL\\WinApp\\Controllers\\BaseController.cs",
+              "RelativeDocumentMoniker": "WinApp\\Controllers\\BaseController.cs",
+              "ToolTip": "D:\\Downloads\\KTPM_FULL\\WinApp\\Controllers\\BaseController.cs",
+              "RelativeToolTip": "WinApp\\Controllers\\BaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:08:15.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Account.cs",
+              "DocumentMoniker": "D:\\Downloads\\KTPM_FULL\\WinApp\\Models\\Account.cs",
+              "RelativeDocumentMoniker": "WinApp\\Models\\Account.cs",
+              "ToolTip": "D:\\Downloads\\KTPM_FULL\\WinApp\\Models\\Account.cs",
+              "RelativeToolTip": "WinApp\\Models\\Account.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:08:12.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\Downloads\\KTPM_FULL\\WinApp\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "WinApp\\Controllers\\LoginController.cs",
+              "ToolTip": "D:\\Downloads\\KTPM_FULL\\WinApp\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "WinApp\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:24:29.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TaiKhoanController.cs",
+              "DocumentMoniker": "D:\\Downloads\\KTPM_FULL\\WinApp\\Controllers\\TaiKhoanController.cs",
+              "RelativeDocumentMoniker": "WinApp\\Controllers\\TaiKhoanController.cs",
+              "ToolTip": "D:\\Downloads\\KTPM_FULL\\WinApp\\Controllers\\TaiKhoanController.cs",
+              "RelativeToolTip": "WinApp\\Controllers\\TaiKhoanController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAAEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:24:40.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MigrateResult.cs",
+              "DocumentMoniker": "D:\\Downloads\\KTPM_FULL\\WinApp\\Models\\MigrateResult.cs",
+              "RelativeDocumentMoniker": "WinApp\\Models\\MigrateResult.cs",
+              "ToolTip": "D:\\Downloads\\KTPM_FULL\\WinApp\\Models\\MigrateResult.cs",
+              "RelativeToolTip": "WinApp\\Models\\MigrateResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T15:37:06.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DonViSelector.xaml.cs",
+              "DocumentMoniker": "D:\\Downloads\\KTPM_FULL\\WinApp\\Views\\HanhChinh\\DonViSelector.xaml.cs",
+              "RelativeDocumentMoniker": "WinApp\\Views\\HanhChinh\\DonViSelector.xaml.cs",
+              "ToolTip": "D:\\Downloads\\KTPM_FULL\\WinApp\\Views\\HanhChinh\\DonViSelector.xaml.cs",
+              "RelativeToolTip": "WinApp\\Views\\HanhChinh\\DonViSelector.xaml.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAE0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:10:09.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Provider.cs",
+              "DocumentMoniker": "D:\\Downloads\\KTPM_FULL\\WinApp\\Models\\Migration\\Provider.cs",
+              "RelativeDocumentMoniker": "WinApp\\Models\\Migration\\Provider.cs",
+              "ToolTip": "D:\\Downloads\\KTPM_FULL\\WinApp\\Models\\Migration\\Provider.cs",
+              "RelativeToolTip": "WinApp\\Models\\Migration\\Provider.cs",
+              "ViewState": "AgIAALIBAAAAAAAAAAAkwLkBAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T15:42:02.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\Downloads\\KTPM_FULL\\WinApp\\App.config",
+              "RelativeDocumentMoniker": "WinApp\\App.config",
+              "ToolTip": "D:\\Downloads\\KTPM_FULL\\WinApp\\App.config",
+              "RelativeToolTip": "WinApp\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-07T15:41:26.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MigrateController.cs",
+              "DocumentMoniker": "D:\\Downloads\\KTPM_FULL\\WinApp\\Controllers\\MigrateController.cs",
+              "RelativeDocumentMoniker": "WinApp\\Controllers\\MigrateController.cs",
+              "ToolTip": "D:\\Downloads\\KTPM_FULL\\WinApp\\Controllers\\MigrateController.cs",
+              "RelativeToolTip": "WinApp\\Controllers\\MigrateController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T15:36:46.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Downloads\\KTPM_FULL\\WinApp\\Actors\\User.cs",
+              "RelativeDocumentMoniker": "WinApp\\Actors\\User.cs",
+              "ToolTip": "D:\\Downloads\\KTPM_FULL\\WinApp\\Actors\\User.cs",
+              "RelativeToolTip": "WinApp\\Actors\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T15:36:28.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Actions.json",
+              "DocumentMoniker": "D:\\Downloads\\KTPM_FULL\\WinApp\\App_Data\\Actions.json",
+              "RelativeDocumentMoniker": "WinApp\\App_Data\\Actions.json",
+              "ToolTip": "D:\\Downloads\\KTPM_FULL\\WinApp\\App_Data\\Actions.json",
+              "RelativeToolTip": "WinApp\\App_Data\\Actions.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-07T15:36:21.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Config.json",
+              "DocumentMoniker": "D:\\Downloads\\KTPM_FULL\\WinApp\\App_Data\\Config.json",
+              "RelativeDocumentMoniker": "WinApp\\App_Data\\Config.json",
+              "ToolTip": "D:\\Downloads\\KTPM_FULL\\WinApp\\App_Data\\Config.json",
+              "RelativeToolTip": "WinApp\\App_Data\\Config.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-07T15:36:18.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Tables.sql",
+              "DocumentMoniker": "D:\\Downloads\\KTPM_FULL\\WinApp\\SQL\\Tables.sql",
+              "RelativeDocumentMoniker": "WinApp\\SQL\\Tables.sql",
+              "ToolTip": "D:\\Downloads\\KTPM_FULL\\WinApp\\SQL\\Tables.sql",
+              "RelativeToolTip": "WinApp\\SQL\\Tables.sql",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwM8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-01-07T15:26:36.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "WinApp.csproj",
+              "DocumentMoniker": "D:\\Downloads\\KTPM_FULL\\WinApp\\WinApp.csproj",
+              "RelativeDocumentMoniker": "WinApp\\WinApp.csproj",
+              "ToolTip": "D:\\Downloads\\KTPM_FULL\\WinApp\\WinApp.csproj",
+              "RelativeToolTip": "WinApp\\WinApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-07T15:16:25.229Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
